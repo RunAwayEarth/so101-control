@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 446">
+<rect width="800" height="446" fill="white"/>
+<g font-family="sans-serif" font-size="13" fill="#182034">
+<text x="76" y="32" font-size="20">SO101 elbow: target vs actual</text>
+<text x="490" y="32" fill="#c04400">Target</text>
+<text x="560" y="32" fill="#1366b2">Actual</text>
+<text x="18" y="58">deg</text>
+<text x="377" y="431">Time (s)</text>
+<path d="M76.00 70V380 M76 380.00H756" stroke="#e0e4ea"/>
+<text x="76.00" y="402" text-anchor="middle">0.00</text>
+<text x="69" y="384.00" text-anchor="end">35.94</text>
+<path d="M212.00 70V380 M76 318.00H756" stroke="#e0e4ea"/>
+<text x="212.00" y="402" text-anchor="middle">0.22</text>
+<text x="69" y="322.00" text-anchor="end">36.58</text>
+<path d="M348.00 70V380 M76 256.00H756" stroke="#e0e4ea"/>
+<text x="348.00" y="402" text-anchor="middle">0.44</text>
+<text x="69" y="260.00" text-anchor="end">37.22</text>
+<path d="M484.00 70V380 M76 194.00H756" stroke="#e0e4ea"/>
+<text x="484.00" y="402" text-anchor="middle">0.66</text>
+<text x="69" y="198.00" text-anchor="end">37.86</text>
+<path d="M620.00 70V380 M76 132.00H756" stroke="#e0e4ea"/>
+<text x="620.00" y="402" text-anchor="middle">0.88</text>
+<text x="69" y="136.00" text-anchor="end">38.50</text>
+<path d="M756.00 70V380 M76 70.00H756" stroke="#e0e4ea"/>
+<text x="756.00" y="402" text-anchor="middle">1.11</text>
+<text x="69" y="74.00" text-anchor="end">39.14</text>
+<path d="M76.00 331.53 H76.55 V312.14 H138.64 V292.75 H199.97 V273.36 H261.59 V253.98 H323.16 V234.59 H385.07 V215.20 H446.70 V195.81 H508.82 V176.42 H570.28 V157.03 H632.38 V137.65 H756.00 V137.65" fill="none" stroke="#c04400" stroke-width="2"/>
+<polyline points="76.00,331.53 76.55,331.53 138.63,314.48 199.97,297.44 261.58,280.40 323.16,246.31 385.07,246.31 446.70,212.22 508.82,212.22 570.28,169.60 632.38,152.56 693.99,126.99 756.00,118.47" fill="none" stroke="#1366b2" stroke-width="2"/>
+</g></svg>
